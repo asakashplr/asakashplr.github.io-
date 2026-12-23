@@ -5,18 +5,18 @@ from pathlib import Path
 # ==========================================
 PROFILE = {
     "name": "A. S. Akash",
-    "role": "VLSI Design Engineer | TCAD Device Modeling & ML-Assisted EDA",
+    "role": "VLSI  Engineer | Electronics and Communication Engineer ",
     "status": "M.Tech VLSI Design • Class of 2027",
-    "location": "Kollam / Amritapuri, Kerala, India",
+    "location": "Kollam / Punalur, Kerala, India",
     "bio": (
-        "Postgraduate researcher at Amrita School of Engineering, Amritapuri with a B.Tech "
+        "Postgraduate student at Amrita School of Engineering, Amritapuri with a B.Tech "
         "in Electronics & Communication Engineering. Focused on RTL Design, Static Timing "
-        "Analysis (STA), semiconductor device simulation, and machine learning surrogate "
-        "models for 22nm FinFET nodes."
+        "Analysis (STA), semiconductor device modelling, and machine learning surrogate "
+       
     ),
-    "email": "your.email@example.com",  # Replace with your real email
+    "email": "akashplr45@gmail.com",  # Replace with your real email
     "github": "https://github.com/asakashplr",
-    "linkedin": "https://linkedin.com/in/YOUR_LINKEDIN_ID",  # Replace with your LinkedIn
+    "linkedin": "www.linkedin.com/in/er-a-s-akash-786b9525a",  
     "finfet_app": "https://finfet-gate-leakage-amrita-vlsi.streamlit.app",
 }
 
@@ -35,18 +35,8 @@ PROJECTS = [
         "link": "https://finfet-gate-leakage-amrita-vlsi.streamlit.app",
         "link_text": "Launch Live Tool ↗",
     },
-    {
-        "meta": "M.Tech Sem 4 Research • Ongoing",
-        "title": "ML Surrogate Modeling for FinFET Self-Heating",
-        "desc": (
-            "Designing a machine learning surrogate modeling and multi-objective optimization "
-            "framework to predict and mitigate electro-thermal self-heating effects in scaled "
-            "FinFET devices, accelerating thermal reliability analysis over conventional TCAD runs."
-        ),
-        "tags": ["Electro-Thermal", "FinFET", "Surrogate ML", "Optimization"],
-        "link": "",
-        "link_text": "In Progress • Amrita VLSI Lab",
-    },
+
+    
     {
         "meta": "Academic Mini-Project",
         "title": "Digital Control System for Alcohol Detection & Engine Locking",
